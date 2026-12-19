@@ -1,9 +1,9 @@
-version="1.13.2"
+version="1.13.3"
 tags={
  "Alternative History"
  "Gameplay"
 }
-name="The Sixtus Peace: 1936 (v1.13.2 French Rework & German Balance)"
+name="The Sixtus Peace: 1936 (v1.13.3 Rhenish Federation)"
 supported_version="1.20.*"
 replace_path="common/national_focus"
 replace_path="common/ideas"
@@ -14,4 +14,3 @@ replace_path="common/bookmarks"
 replace_path="events"
 replace_path="history/countries"
 replace_path="history/states"
-replace_path="gfx/loadingscreens"

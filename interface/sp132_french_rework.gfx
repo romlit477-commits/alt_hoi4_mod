@@ -1,0 +1,312 @@
+spriteTypes = {
+ spriteType = { name = "GFX_NFA_French_Market" texturefile = "gfx/interface/goals/FRA/NFA_French_Market.png" }
+ spriteType = {
+  name = "GFX_NFA_French_Market_shine"
+  texturefile = "gfx/interface/goals/FRA/NFA_French_Market.png"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/NFA_French_Market.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = -90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/NFA_French_Market.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = 90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  legacy_lazy_load = no
+ }
+ spriteType = { name = "GFX_NFA_Marin" texturefile = "gfx/interface/goals/FRA/NFA_Marin.png" }
+ spriteType = {
+  name = "GFX_NFA_Marin_shine"
+  texturefile = "gfx/interface/goals/FRA/NFA_Marin.png"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/NFA_Marin.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = -90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/NFA_Marin.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = 90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  legacy_lazy_load = no
+ }
+ spriteType = { name = "GFX_NFA_national_recovery" texturefile = "gfx/interface/goals/FRA/NFA_national_recovery.png" }
+ spriteType = {
+  name = "GFX_NFA_national_recovery_shine"
+  texturefile = "gfx/interface/goals/FRA/NFA_national_recovery.png"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/NFA_national_recovery.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = -90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/NFA_national_recovery.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = 90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  legacy_lazy_load = no
+ }
+ spriteType = { name = "GFX_NFA_New_Old_France" texturefile = "gfx/interface/goals/FRA/NFA_New_Old_France.png" }
+ spriteType = {
+  name = "GFX_NFA_New_Old_France_shine"
+  texturefile = "gfx/interface/goals/FRA/NFA_New_Old_France.png"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/NFA_New_Old_France.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = -90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/NFA_New_Old_France.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = 90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  legacy_lazy_load = no
+ }
+ spriteType = { name = "GFX_NFA_Populist_Democracy" texturefile = "gfx/interface/goals/FRA/NFA_Populist_Democracy.png" }
+ spriteType = {
+  name = "GFX_NFA_Populist_Democracy_shine"
+  texturefile = "gfx/interface/goals/FRA/NFA_Populist_Democracy.png"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/NFA_Populist_Democracy.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = -90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/NFA_Populist_Democracy.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = 90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  legacy_lazy_load = no
+ }
+ spriteType = { name = "GFX_NFA_relax_censor" texturefile = "gfx/interface/goals/FRA/NFA_relax_censor.png" }
+ spriteType = {
+  name = "GFX_NFA_relax_censor_shine"
+  texturefile = "gfx/interface/goals/FRA/NFA_relax_censor.png"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/NFA_relax_censor.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = -90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/NFA_relax_censor.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = 90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  legacy_lazy_load = no
+ }
+ spriteType = { name = "GFX_NFA_Reynaud" texturefile = "gfx/interface/goals/FRA/NFA_Reynaud.png" }
+ spriteType = {
+  name = "GFX_NFA_Reynaud_shine"
+  texturefile = "gfx/interface/goals/FRA/NFA_Reynaud.png"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/NFA_Reynaud.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = -90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/NFA_Reynaud.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = 90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  legacy_lazy_load = no
+ }
+ spriteType = { name = "GFX_NFA_Third_Republic_Triumphant" texturefile = "gfx/interface/goals/FRA/NFA_Third_Republic_Triumphant.png" }
+ spriteType = {
+  name = "GFX_NFA_Third_Republic_Triumphant_shine"
+  texturefile = "gfx/interface/goals/FRA/NFA_Third_Republic_Triumphant.png"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/NFA_Third_Republic_Triumphant.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = -90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/NFA_Third_Republic_Triumphant.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = 90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  legacy_lazy_load = no
+ }
+ spriteType = { name = "GFX_focus_piere_laval" texturefile = "gfx/interface/goals/FRA/piere_laval.png" }
+ spriteType = {
+  name = "GFX_focus_piere_laval_shine"
+  texturefile = "gfx/interface/goals/FRA/piere_laval.png"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/piere_laval.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = -90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/piere_laval.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = 90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  legacy_lazy_load = no
+ }
+ spriteType = { name = "GFX_focus_metalborderredleaves" texturefile = "gfx/interface/goals/FRA/metalborderredleaves.png" }
+ spriteType = {
+  name = "GFX_focus_metalborderredleaves_shine"
+  texturefile = "gfx/interface/goals/FRA/metalborderredleaves.png"
+  effectFile = "gfx/FX/buttonstate.lua"
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/metalborderredleaves.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = -90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  animation = {
+   animationmaskfile = "gfx/interface/goals/FRA/metalborderredleaves.png"
+   animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+   animationrotation = 90.0
+   animationlooping = no
+   animationtime = 0.75
+   animationdelay = 0
+   animationblendmode = "add"
+   animationtype = "scrolling"
+   animationrotationoffset = { x = 0.0 y = 0.0 }
+   animationtexturescale = { x = 1.0 y = 1.0 }
+  }
+  legacy_lazy_load = no
+ }
+}

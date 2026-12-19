@@ -1,0 +1,3 @@
+on_actions = {
+ on_daily_FRA = { effect = { if = { limit = { OR = { NOT = { country_exists = WHT } NOT = { country_exists = RSF } NOT = { WHT = { has_war_with = RSF } } } } if = { limit = { has_idea = FRA_white_intervention_spirit } remove_ideas = FRA_white_intervention_spirit } if = { limit = { has_idea = FRA_white_intervention_spirit_2 } remove_ideas = FRA_white_intervention_spirit_2 } if = { limit = { has_idea = FRA_white_intervention_spirit_3 } remove_ideas = FRA_white_intervention_spirit_3 } if = { limit = { has_idea = NFA_volunteer_red_spirit } remove_ideas = NFA_volunteer_red_spirit } } } }
+}

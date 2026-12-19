@@ -131,11 +131,6 @@ recruit_character = SP26_WGR_labour_leader
 recruit_character = SP26_WGR_directorate_leader
 
 # Federal political leadership and army command
-recruit_character = GER_erwin_rommel
-recruit_character = GER_wilhelm_list
-recruit_character = GER_wilhelm_ritter_von_leeb
-recruit_character = GER_maximilian_von_weichs
-recruit_character = GER_gerd_von_rundstedt
 recruit_character = SP47_WGR_national_leader
 
 if = { limit = { has_dlc = "By Blood Alone" } set_technology = {
@@ -181,3 +176,17 @@ recruit_character = SP128_WGR_02
 recruit_character = SP128_WGR_03
 recruit_character = SP128_WGR_04
 recruit_character = SP128_WGR_05
+
+add_ideas = SP132_WGR_reconstruction
+set_war_support = 0.40
+
+recruit_character = SP133_WGR_officer_rommel
+recruit_character = SP133_WGR_officer_list
+recruit_character = SP133_WGR_officer_leeb
+recruit_character = SP133_WGR_officer_weichs
+recruit_character = SP133_WGR_officer_falkenhorst
+recruit_character = SP133_WGR_officer_stulpnagel
+recruit_character = SP133_WGR_officer_hoth
+recruit_character = SP133_WGR_officer_hoepner
+recruit_character = SP133_WGR_officer_hubert_lanz
+recruit_character = SP133_WGR_officer_heusinger

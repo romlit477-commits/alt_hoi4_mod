@@ -116,7 +116,7 @@ country_event = {
  desc = sp29.26.d
  is_triggered_only = yes
  option = { name = sp29.26.a0 ai_chance = { factor = 0 } WGR = { set_country_flag = SP29_rhine_offer_refused add_political_power = 25 create_wargoal = { type = annex_everything target = GER  expire = 3650} country_event = { id = sp47.1 } } }
- option = { name = sp29.26.a1 ai_chance = { factor = 100 } if = { limit = { country_exists = WGR country_exists = GER } WGR = { annex_country = { target = GER transfer_troops = yes } } } }
+ option = { name = sp29.26.a1 ai_chance = { factor = 100 } if = { limit = { country_exists = WGR country_exists = GER WGR = { NOT = { has_war_with = GER } } } WGR = { annex_country = { target = GER transfer_troops = yes } } } }
 }
 country_event = {
  id = sp29.27

@@ -1,0 +1,12 @@
+characters = {
+ SP133_WGR_officer_rommel = { name = SP133_WGR_officer_rommel portraits = { army = { large = "GFX_portrait_generic_land_europe_1" } } corps_commander = { skill = 4 attack_skill = 4 defense_skill = 3 planning_skill = 3 logistics_skill = 3 } }
+ SP133_WGR_officer_list = { name = SP133_WGR_officer_list portraits = { army = { large = "GFX_portrait_generic_land_europe_3" } } field_marshal = { skill = 3 attack_skill = 3 defense_skill = 4 planning_skill = 3 logistics_skill = 3 } }
+ SP133_WGR_officer_leeb = { name = SP133_WGR_officer_leeb portraits = { army = { large = "GFX_portrait_generic_land_europe_1" } } field_marshal = { skill = 3 attack_skill = 2 defense_skill = 4 planning_skill = 4 logistics_skill = 3 } }
+ SP133_WGR_officer_weichs = { name = SP133_WGR_officer_weichs portraits = { army = { large = "GFX_portrait_generic_land_europe_3" } } corps_commander = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 4 logistics_skill = 3 } }
+ SP133_WGR_officer_falkenhorst = { name = SP133_WGR_officer_falkenhorst portraits = { army = { large = "GFX_portrait_generic_land_europe_1" } } corps_commander = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 3 } }
+ SP133_WGR_officer_stulpnagel = { name = SP133_WGR_officer_stulpnagel portraits = { army = { large = "GFX_portrait_generic_land_europe_3" } } corps_commander = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 4 logistics_skill = 2 } }
+ SP133_WGR_officer_hoth = { name = SP133_WGR_officer_hoth portraits = { army = { large = "GFX_portrait_generic_land_europe_1" } } corps_commander = { skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 3 logistics_skill = 3 } }
+ SP133_WGR_officer_hoepner = { name = SP133_WGR_officer_hoepner portraits = { army = { large = "GFX_portrait_generic_land_europe_3" } } corps_commander = { skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 3 logistics_skill = 3 } }
+ SP133_WGR_officer_hubert_lanz = { name = SP133_WGR_officer_hubert_lanz portraits = { army = { large = "GFX_portrait_generic_land_europe_1" } } corps_commander = { skill = 2 attack_skill = 2 defense_skill = 3 planning_skill = 2 logistics_skill = 3 } }
+ SP133_WGR_officer_heusinger = { name = SP133_WGR_officer_heusinger portraits = { army = { large = "GFX_portrait_generic_land_europe_3" } } corps_commander = { skill = 2 attack_skill = 2 defense_skill = 2 planning_skill = 3 logistics_skill = 3 } }
+}

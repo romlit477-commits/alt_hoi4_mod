@@ -1,5 +1,7 @@
 on_actions = {
  on_daily_WGR = { effect = {
+  if = { limit = { country_exists = GER has_war_with = GER } set_country_flag = SP133_WGR_fought_german_war }
+  else = { if = { limit = { has_idea = SP133_WGR_war_emergency } remove_ideas = SP133_WGR_war_emergency } if = { limit = { has_idea = SP133_WGR_war_industry } remove_ideas = SP133_WGR_war_industry } if = { limit = { has_idea = SP133_WGR_war_resolve } remove_ideas = SP133_WGR_war_resolve } if = { limit = { has_idea = SP133_WGR_war_relief } remove_ideas = SP133_WGR_war_relief } }
   if = { limit = { country_exists = GER has_war_with = GER NOT = { has_global_flag = SP49_german_war_reserves } }
    set_global_flag = SP49_german_war_reserves
  SP61_news_german_war = yes

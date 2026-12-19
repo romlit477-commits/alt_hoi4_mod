@@ -1,0 +1,24 @@
+ideas = { country = {
+ FRA_authority_laval = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.08 stability_factor = 0.03 } }
+ FRA_laval_media = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.04 } }
+ FRA_laval_trade_and_franc_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.03 production_speed_industrial_complex_factor = 0.05 } }
+ FRA_Austerity_Measures = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { consumer_goods_factor = -0.05 stability_factor = -0.03 } }
+ FRA_protection_of_private_property = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { production_speed_industrial_complex_factor = 0.05 } }
+ FRA_conservative_republic = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.05 political_power_gain = 0.05 } }
+ FRA_marin_federation_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.05 stability_factor = 0.03 } }
+ FRA_moral_order_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.04 } }
+ FRA_army_first_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { production_speed_arms_factory_factor = 0.08 army_org_factor = 0.03 } }
+ FRA_social_paternalism_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.04 consumer_goods_factor = -0.025 } }
+ FRA_unyielding_patriotism_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { war_support_factor = 0.05 army_defence_factor = 0.04 } }
+ FRA_reynaud_turnaround_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.05 } }
+ FRA_capital_return_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { production_speed_industrial_complex_factor = 0.06 } }
+ FRA_flexible_workweek_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.05 } }
+ FRA_revived_republic_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.05 research_speed_factor = 0.025 } }
+ FRA_white_intervention_spirit = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { send_volunteer_size = 1 } }
+ FRA_white_intervention_spirit_2 = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { send_volunteer_size = 2 } }
+ FRA_white_intervention_spirit_3 = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { send_volunteer_size = 3 } }
+ NFA_volunteer_red_spirit = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { send_volunteer_size = 2 } }
+ SP132_GER_reconstruction = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.08 production_speed_buildings_factor = 0.10 army_org_factor = 0.05 } }
+ SP132_WGR_reconstruction = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.10 production_speed_buildings_factor = 0.10 army_org_factor = 0.05 } }
+ SP132_WGR_joint_staff = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { army_attack_factor = 0.05 army_defence_factor = 0.05 planning_speed = 0.10 } }
+} }

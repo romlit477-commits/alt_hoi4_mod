@@ -36,6 +36,14 @@ units = {
  division = { name = "28. Federal Motorised Division" location = 692 division_template = "Federal Motorised Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
  division = { name = "29. Federal Mountain Brigade" location = 708 division_template = "Federal Mountain Brigade" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
  division = { name = "30. Federal Mountain Brigade" location = 9515 division_template = "Federal Mountain Brigade" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+
+ # v1.13.2 reinforcement formations
+ division = { name = "31. Federal Infantry Division" location = 6469 division_template = "Federal Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "32. Federal Infantry Division" location = 587 division_template = "Federal Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "33. Federal Infantry Division" location = 495 division_template = "Federal Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "34. Federal Infantry Division" location = 692 division_template = "Federal Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "35. Federal Reserve Division" location = 9515 division_template = "SP_Sixtus_Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "36. Federal Reserve Division" location = 241 division_template = "SP_Sixtus_Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
 }
 instant_effect = {
  add_equipment_production = { equipment = { type = infantry_equipment_1 creator = WGR } requested_factories = 7 progress = 0.1 efficiency = 50 }

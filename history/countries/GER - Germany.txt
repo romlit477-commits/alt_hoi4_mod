@@ -1097,3 +1097,5 @@ recruit_character = SP128_GER_02
 recruit_character = SP128_GER_03
 recruit_character = SP128_GER_04
 recruit_character = SP128_GER_05
+
+add_ideas = SP132_GER_reconstruction

@@ -1,0 +1,2 @@
+add_namespace = sp132_fra
+country_event = { id = sp132_fra.1 title = sp132_fra.1.t desc = sp132_fra.1.d is_triggered_only = yes trigger = { NOT = { has_war_with = FRA } } option = { name = sp132_fra.1.a ai_chance = { factor = 70 } diplomatic_relation = { country = FRA relation = non_aggression_pact active = yes } } option = { name = sp132_fra.1.b ai_chance = { factor = 30 } } }

@@ -1,0 +1,11 @@
+add_namespace = sp133wgr
+country_event = {
+ id = sp133wgr.1 title = sp133wgr.1.t desc = sp133wgr.1.d is_triggered_only = yes
+ option = { name = sp133wgr.1.a ai_chance = { factor = 75 } add_stability = 0.03 add_political_power = -25 }
+ option = { name = sp133wgr.1.b ai_chance = { factor = 25 } add_war_support = 0.04 add_stability = -0.02 add_political_power = 25 }
+}
+country_event = {
+ id = sp133wgr.2 title = sp133wgr.2.t desc = sp133wgr.2.d is_triggered_only = yes
+ option = { name = sp133wgr.2.a ai_chance = { factor = 75 } if = { limit = { has_idea = war_economy } add_ideas = partial_economic_mobilisation } if = { limit = { has_idea = extensive_conscription } add_ideas = limited_conscription } add_stability = 0.03 }
+ option = { name = sp133wgr.2.b ai_chance = { factor = 25 } add_war_support = 0.02 add_political_power = 35 }
+}

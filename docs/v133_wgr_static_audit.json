@@ -1,0 +1,15 @@
+{
+  "focus_count": 151,
+  "new_focus_count": 76,
+  "original_focus_count": 75,
+  "duplicate_positions": 0,
+  "unresolved_prerequisites": 0,
+  "prerequisite_cycles": 0,
+  "asymmetric_mutual_exclusions": 0,
+  "missing_new_focus_icons": [],
+  "missing_focus_idea_references": [],
+  "upward_prerequisite_links": [],
+  "script_files_checked": 2845,
+  "unbalanced_scripts": [],
+  "live_test": false
+}
