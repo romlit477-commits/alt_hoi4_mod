@@ -4,7 +4,7 @@ focus_tree = {
     country = {
         factor = 0
         modifier = {
-            add = 1000000
+            add = 10
             original_tag = FRA
         }
     }
@@ -2530,13 +2530,16 @@ focus = {
 	    x = 8
 	    y = 8
 	    cost = 5
-		prerequisite = { focus = FRA_common_power_resolution }
-        available = { has_country_flag = FRA_path_laval }
+	    available = {
+         has_country_flag = FRA_path_laval
+	    }
 	    ai_will_do = {
          factor = 10
 	    }
-	    completion_reward = { add_political_power = 50 add_stability = 0.03 }
-    }
+	    completion_reward = {
+         add_political_power = 50 add_stability = 0.03
+	    }
+	}
 
 	# 2. Левая колонка — 1-й ряд
 	focus = {
@@ -2807,13 +2810,12 @@ focus = {
 	    x = 4
 	    y = 11
 	    cost = 5
+	    available = {
+         has_country_flag = FRA_path_marin
+	    }
 	    ai_will_do = {
          factor = 10
-			}
-			
-		prerequisite = { focus = FRA_common_power_resolution }
-        available = { has_country_flag = FRA_path_marin }
-
+	    }
 	    completion_reward = {
          add_stability = 0.05
          add_political_power = 75
@@ -2934,13 +2936,12 @@ focus = {
 	    x = 0
 	    y = 11
 	    cost = 5
+	    available = {
+         has_country_flag = FRA_path_reynaud
+	    }
 	    ai_will_do = {
          factor = 10
 	    }
-		
-			prerequisite = { focus = FRA_common_power_resolution }
-        available = { has_country_flag = FRA_path_reynaud }
-
 	    completion_reward = {
          add_stability = -0.05
          add_political_power = 50
