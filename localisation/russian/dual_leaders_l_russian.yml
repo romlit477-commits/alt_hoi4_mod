@@ -1,0 +1,11 @@
+﻿l_russian:
+    # GUI Localisation, do not edit!
+ second_leader_tt_politics:0 "§Y[Root.GetSecondTitle]§!"
+ second_leader_tt_diplo:0 "§Y[This.GetSecondTitle]§!"
+ dual_leader_name_politics:0 "[Root.GetDualLeaderName]"
+ dual_leader_name_diplo:0 "[This.GetDualLeaderName]"
+    # Nation Specific Localisation
+ GER_Wilhelm_title:0 "Император"
+ GER_Wilhelm_TT:0 "Германский император"
+ GER_Wilhelm:0 "Вильгельм II"
+ 

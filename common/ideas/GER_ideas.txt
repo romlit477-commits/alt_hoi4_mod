@@ -1,0 +1,93 @@
+ideas = { 
+    country = {
+	    german_industrial_miracle = {
+	
+		    allowed = {
+			    original_tag = GER
+			}
+			
+			allowed_civil_war = {
+			    always = yes
+			}
+			
+			removal_cost = -1
+			
+			picture = generic_factory_glow
+			
+			modifier = {
+				consumer_goods_factor = -0.15
+				production_factory_efficiency_gain_factor = 0.20
+				production_factory_max_efficiency_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				global_building_slots_factor = 0.15
+            }
+		}
+		economic_fortress = {
+	
+		    allowed = {
+			    original_tag = GER
+			}
+			
+			allowed_civil_war = {
+			    always = yes
+			}
+			
+			removal_cost = -1
+			
+			picture = generic_autarky
+			
+			modifier = {
+				local_resources_factor = 0.15
+				production_lack_of_resource_penalty_factor = -0.15
+				production_speed_synthetic_refinery_factor = 0.25
+				min_export = -0.2
+            }
+		}
+		lower_the_requirements_for_armored_vehicles = {
+	
+		    allowed = {
+			    original_tag = GER
+			}
+			
+			allowed_civil_war = {
+			    always = yes
+			}
+			
+			removal_cost = -1
+			
+			picture = army_armor_corps
+			
+			modifier = {
+				
+            }
+			equipment_bonus = {
+				armor = {
+					build_cost_ic = -0.10
+					reliability = -0.05
+					instant = yes
+				}
+			}
+		}
+		arsenal_of_the_empire = {
+	
+		    allowed = {
+			    original_tag = GER
+			}
+			
+			allowed_civil_war = {
+			    always = yes
+			}
+			
+			removal_cost = -1
+			
+			picture = imperial_pride_guns
+			
+			modifier = {
+				production_speed_arms_factory_factor = 0.15
+				industrial_capacity_factory = 0.1
+				conversion_cost_civ_to_mil_factor = -0.40
+				war_support_factor = 0.05
+            }
+		}
+	}
+}

@@ -1,0 +1,17 @@
+industrial_integration = {
+	icon = GFX_idea_generic_factory_glow
+	enable = { always = yes }
+	consumer_goods_factor = var_ger_consumer_goods_f
+	production_factory_efficiency_gain_factor = var_ger_effiency_f
+	production_factory_max_efficiency_factor = var_ger_max_effiency_f
+	production_speed_industrial_complex_factor = var_ger_civ_build_f
+	global_building_slots_factor = var_ger_global_building_slots_f
+}
+the_race_toward_autarky = {
+	icon = GFX_idea_generic_autarky
+	enable = { always = yes }
+	local_resources_factor = var_ger_local_resources_f
+	production_lack_of_resource_penalty_factor = var_ger_pr_lack_of_res_p_f
+	production_speed_synthetic_refinery_factor = var_ger_pr_speed_sunt_ref_f
+	min_export = var_ger_min_export
+}

@@ -8,6 +8,7 @@ focus_tree = {
             original_tag = FRA
         }
     }
+	default = no
 
     focus = {
         id = FRA_common_legacy

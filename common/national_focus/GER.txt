@@ -1,0 +1,1094 @@
+focus_tree = {
+	id = GER_tree
+	country = {
+		factor = 20000
+		modifier = {
+			add = 10
+			tag = GER
+		}
+	}
+	default = no
+	
+	###############################################
+	############# ЭКОНОМИЧЕСКАЯ ВЕТКА #############
+	###############################################
+	
+	focus = {
+		id = GER_industrial_integration
+		icon = GFX_SP36_goal_033ce3f1e1b4c7
+		cost = 5
+		mutually_exclusive = {
+			focus = GER_the_race_toward_autarky
+		}
+		x = 10
+		y = 0
+		completion_reward = {
+			hidden_effect = { add_dynamic_modifier = { modifier = industrial_integration } }
+			custom_effect_tooltip = GER_industrial_integration_tt
+			set_variable = { var_ger_consumer_goods_f = -0.05 tooltip = consumer_goods_factor_tt }
+			set_variable = { var_ger_global_building_slots_f = 0.10 tooltip = global_building_slots_factor_tt }
+			force_update_dynamic_modifier = yes
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_tech_bonus = {
+				name = GER_industrial_expansion
+				bonus = 1
+				uses = 2
+				category = industry
+			}
+		}
+	}
+	focus = {
+		id = GER_private_defense_contracts
+		icon = GFX_GER_Mauser_Werke_Contracts
+		cost = 5
+		prerequisite = {
+			focus = GER_industrial_integration
+		}
+		x = 8
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = GER_change_industrial_integration_tt
+			add_to_variable = { var_ger_effiency_f = 0.05 tooltip = production_factory_efficiency_gain_factor_tt }
+			add_to_variable = { var_ger_max_effiency_f = 0.05 tooltip = production_factory_max_efficiency_factor_tt }
+			force_update_dynamic_modifier = yes
+		}
+	}
+	focus = {
+		id = GER_development_of_the_machine_tool_industry
+		icon = GFX_SP53_goal_197a6c3d70f9af
+		cost = 5
+		prerequisite = {
+			focus = GER_private_defense_contracts
+		}
+		available = {
+			has_dynamic_modifier = { modifier = industrial_integration }
+		}
+		x = 5
+		y = 2
+		completion_reward = {
+			custom_effect_tooltip = GER_change_industrial_integration_tt
+			add_to_variable = { var_ger_effiency_f = 0.05 tooltip = production_factory_efficiency_gain_factor_tt }
+			add_to_variable = { var_ger_max_effiency_f = 0.05 tooltip = production_factory_max_efficiency_factor_tt }
+			force_update_dynamic_modifier = yes
+		}
+	}
+	focus = {
+		id = GER_industrial_credit
+		icon = GFX_GER_Industry_Fund
+		cost = 5
+		prerequisite = {
+			focus = GER_private_defense_contracts
+		}
+		x = 9
+		y = 2
+		completion_reward = {
+			custom_effect_tooltip = GER_change_industrial_integration_tt
+			add_to_variable = { var_ger_civ_build_f = 0.10 tooltip = production_speed_industrial_complex_factor_tt }
+			add_to_variable = { var_ger_global_building_slots_f = 0.05 tooltip = global_building_slots_factor_tt }
+			force_update_dynamic_modifier = yes
+		}
+	}
+	focus = {
+		id = GER_development_of_konigsberg
+		icon = GFX_GER_Homes_Modern_German_City
+		cost = 5
+		prerequisite = {
+			focus = GER_private_defense_contracts
+		}
+		available = {
+			has_full_control_of_state = 763
+		}
+		x = 7
+		y = 2
+		completion_reward = {
+			763 = {
+				if = {
+					limit = {
+						is_fully_controlled_by = ROOT
+						free_building_slots = {
+							building = industrial_complex
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+			763 = {
+				if = {
+					limit = {
+						is_fully_controlled_by = ROOT
+						free_building_slots = {
+							building = infrastructure
+							size > 0
+						}
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_preparation_of_a_war_economy
+		icon = GFX_SP51_goal_a58926ffb7dec4
+		cost = 5
+		prerequisite = {
+			focus = GER_development_of_konigsberg
+		}
+		available = {
+			OR = {
+				has_war = yes
+				has_war_support > 0.35
+			}
+		}
+		bypass = {
+			OR = {
+				has_idea = war_economy
+				has_idea = tot_economic_mobilisation
+			}
+		}
+		x = 6
+		y = 3
+		completion_reward = {
+			add_ideas = war_economy
+		}
+	}
+	focus = {
+		id = GER_revive_the_factories_in_pomerania
+		icon = GFX_GER_Wehrtechnische_Fakultat_Morgen
+		cost = 5
+		prerequisite = {
+			focus = GER_development_of_konigsberg
+		}
+		prerequisite = {
+			focus = GER_industrial_credit
+		}
+		available = {
+			has_full_control_of_state = 62
+			has_full_control_of_state = 63
+		}
+		x = 8
+		y = 3
+		completion_reward = {
+			63 = {
+				if = {
+					limit = {
+						is_fully_controlled_by = ROOT
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			62 = {
+				if = {
+					limit = {
+						is_fully_controlled_by = ROOT
+						free_building_slots = {
+							building = arms_factory
+							size > 1
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_flow_production
+		icon = GFX_GER_Rationalizing_Production_Lines
+		cost = 5
+		prerequisite = {
+			focus = GER_industrial_credit
+		}
+		x = 10
+		y = 3
+		completion_reward = {
+			custom_effect_tooltip = GER_change_industrial_integration_tt
+			add_to_variable = { var_ger_effiency_f = 0.05 tooltip = production_factory_efficiency_gain_factor_tt }
+			add_to_variable = { var_ger_max_effiency_f = 0.05 tooltip = production_factory_max_efficiency_factor_tt }
+			force_update_dynamic_modifier = yes
+		}
+	}
+	focus = {
+		id = GER_porsche_car_contracts
+		icon = GFX_SP51_goal_6d390abae57208
+		cost = 5
+		prerequisite = {
+			focus = GER_revive_the_factories_in_pomerania
+		}
+		prerequisite = {
+			focus = GER_flow_production
+		}
+		x = 9
+		y = 4
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				mio:GER_porsche_organization = {
+					add_mio_size = 1
+					add_mio_funds_gain_factor = 0.15
+					add_mio_research_bonus = 0.05
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_steel_industry_investments
+		icon = GFX_GER_Berlins_Own_Steelworks_Vestag
+		cost = 5
+		prerequisite = {
+			focus = GER_revive_the_factories_in_pomerania
+		}
+		prerequisite = {
+			focus = GER_preparation_of_a_war_economy
+		}
+		available = {
+			any_owned_state = {
+				is_core_of = ROOT
+				is_fully_controlled_by = ROOT
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+		}
+		x = 7
+		y = 4
+		completion_reward = {
+			random_core_state = {
+				limit = {
+					is_owned_by = ROOT
+					is_fully_controlled_by = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_resource = {
+					type = steel
+					amount = 30
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_invest_in_daimler_benz
+		icon = GFX_GER_Renault_Mercedes_Projects
+		cost = 5
+		prerequisite = {
+			focus = GER_flow_production
+		}
+		x = 11
+		y = 4
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				mio:GER_daimler_benz_organization = {
+					add_mio_size = 1
+					add_mio_funds_gain_factor = 0.25
+					add_mio_research_bonus = 0.05
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_german_industrial_miracle
+		icon = GFX_SP100_goal_2149b522ac7099
+		cost = 5
+		prerequisite = {
+			focus = GER_steel_industry_investments
+		}
+		prerequisite = {
+			focus = GER_porsche_car_contracts
+		}
+		x = 8
+		y = 5
+		completion_reward = {
+			remove_dynamic_modifier = { modifier = industrial_integration }
+			set_variable = { var_ger_consumer_goods_f = 0 }
+			set_variable = { var_ger_effiency_f = 0 }
+			set_variable = { var_ger_max_effiency_f = 0 }
+			set_variable = { var_ger_civ_build_f = 0 }
+			set_variable = { var_ger_global_building_slots_f = 0 }
+			add_ideas = german_industrial_miracle
+		}
+	}
+	focus = {
+		id = GER_brandenburg_railway
+		icon = GFX_SP53_goal_2f4347695979ad
+		cost = 5
+		prerequisite = {
+			focus = GER_industrial_integration
+			focus = GER_the_race_toward_autarky
+		}
+		available = {
+			has_full_control_of_state = 64
+		}
+		x = 13
+		y = 1
+		completion_reward = {
+			64 = {
+				if = {
+					limit = {
+						is_fully_controlled_by = ROOT
+						free_building_slots = {
+							building = infrastructure
+							size > 0
+						}
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_restore_the_rhineland_enterprises
+		icon = GFX_SP100_goal_020a6c834b0901
+		cost = 5
+		prerequisite = {
+			focus = GER_brandenburg_railway
+		}
+		available = {
+			has_full_control_of_state = 42
+			has_full_control_of_state = 51
+		}
+		x = 14
+		y = 2
+		completion_reward = {
+			42 = {
+				if = {
+					limit = {
+						is_fully_controlled_by = ROOT
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			51 = {
+				if = {
+					limit = {
+						is_fully_controlled_by = ROOT
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_ruhr_dam
+		icon = GFX_SP36_goal_f4296a417ac699
+		cost = 5
+		prerequisite = {
+			focus = GER_restore_the_rhineland_enterprises
+		}
+		available = {
+			has_full_control_of_state = 42
+			has_full_control_of_state = 51
+		}
+		x = 14
+		y = 3
+		completion_reward = {
+			51 = {
+				add_building_construction = {
+					type = dam
+					level = 1
+					instant_build = yes
+					province = {
+						id = 3547
+					}
+				}
+			}
+			42 = {
+				add_building_construction = {
+					type = dam
+					level = 1
+					instant_build = yes
+					province = {
+						id = 11494
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_silesian_coal_industry
+		icon = GFX_SP51_goal_f2f067af4667ed
+		cost = 5
+		prerequisite = {
+			focus = GER_brandenburg_railway
+		}
+		available = {
+			OR = {
+				has_full_control_of_state = 66
+				has_full_control_of_state = 67
+				has_full_control_of_state = 762
+			}
+		}
+		x = 12
+		y = 2
+		completion_reward = {
+			66 = {
+				if = {
+					limit = { is_fully_controlled_by = ROOT }
+					add_resource = {
+						type = coal
+						amount = 8
+					}
+				}
+			}
+			67 = {
+				if = {
+					limit = { is_fully_controlled_by = ROOT }
+					add_resource = {
+						type = coal
+						amount = 8
+					}
+				}
+			}
+			762 = {
+				if = {
+					limit = { is_fully_controlled_by = ROOT }
+					add_resource = {
+						type = coal
+						amount = 12
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_subsidize_henschel
+		icon = GFX_SP51_goal_b12c6c79471e80
+		cost = 5
+		prerequisite = {
+			focus = GER_silesian_coal_industry
+		}
+		x = 12
+		y = 3
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				mio:GER_henschel_organization = {
+					add_mio_size = 1
+					add_mio_funds_gain_factor = 0.15
+					add_mio_research_bonus = 0.05
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_university_reform
+		icon = GFX_GER_Pioneers_European_Edisons
+		cost = 5
+		prerequisite = {
+			focus = GER_subsidize_henschel
+		}
+		prerequisite = {
+			focus = GER_ruhr_dam
+		}
+		available = {
+			has_full_control_of_state = 64
+		}
+		x = 13
+		y = 4
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = GER_the_race_toward_autarky
+		icon = GFX_generic_autarky
+		cost = 5
+		mutually_exclusive = {
+			focus = GER_industrial_integration
+		}
+		x = 17
+		y = 0
+		completion_reward = {
+			hidden_effect = { add_dynamic_modifier = { modifier = the_race_toward_autarky } }
+			custom_effect_tooltip = GER_the_race_toward_autarky_tt
+			set_variable = { var_ger_local_resources_f = 0.05 tooltip = local_resources_factor_tt }
+			set_variable = { var_ger_pr_lack_of_res_p_f = -0.05 tooltip = production_lack_of_resource_penalty_factor_tt }
+			set_variable = { var_ger_min_export = -0.1 tooltip = min_export_tt }
+			force_update_dynamic_modifier = yes
+		}
+	}
+	focus = {
+		id = GER_experiments_with_rubber
+		icon = GFX_GER_Sensing_Plastic_Future
+		cost = 5
+		prerequisite = {
+			focus = GER_the_race_toward_autarky
+		}
+		x = 18
+		y = 1
+		completion_reward = {
+			custom_effect_tooltip = GER_change_the_race_toward_autarky_tt
+			add_to_variable = { var_ger_local_resources_f = 0.05 tooltip = local_resources_factor_tt }
+			add_to_variable = { var_ger_pr_speed_sunt_ref_f = 0.15 tooltip = production_speed_synthetic_refinery_factor_tt }
+			force_update_dynamic_modifier = yes
+			
+			custom_effect_tooltip = generic_skip_one_line_tt
+			
+			add_tech_bonus = {
+				name = GER_industrial_expansion
+				bonus = 1
+				uses = 1
+				category = industry
+			}
+		}
+	}
+	focus = {
+		id = GER_strategic_petroleum_reserves
+		icon = GFX_GER_Energy_Security_Petrochemicals
+		cost = 5
+		prerequisite = {
+			focus = GER_experiments_with_rubber
+		}
+		available = {
+			OR = {
+				has_tech = synth_oil_experiments
+				any_controlled_state = {
+					synthetic_refinery > 0
+				}
+			}
+		}
+		x = 17
+		y = 2
+		completion_reward = {
+			modify_building_resources = {
+				building = synthetic_refinery
+				resource = rubber
+				amount = 1
+			}
+			custom_effect_tooltip = GER_change_the_race_toward_autarky_tt
+			add_to_variable = { var_ger_pr_speed_sunt_ref_f = 0.05 tooltip = production_speed_synthetic_refinery_factor_tt }
+			force_update_dynamic_modifier = yes
+		}
+	}
+	focus = {
+		id = GER_expand_aluminum_deposits
+		icon = GFX_GER_expand_aluminum_deposits
+		cost = 5
+		prerequisite = {
+			focus = GER_experiments_with_rubber
+		}
+		available = {
+			any_owned_state = {
+				is_core_of = ROOT
+				is_fully_controlled_by = ROOT
+			}
+		}
+		x = 19
+		y = 2
+		completion_reward = {
+			random_core_state = {
+				limit = {
+					is_owned_by = ROOT
+					is_fully_controlled_by = ROOT
+				}
+				add_resource = {
+					type = aluminium
+					amount = 12
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_owned_by = ROOT
+					is_fully_controlled_by = ROOT
+				}
+				add_resource = {
+					type = aluminium
+					amount = 12
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_owned_by = ROOT
+					is_fully_controlled_by = ROOT
+				}
+				add_resource = {
+					type = aluminium
+					amount = 12
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_rhenish_coal_potential
+		icon = GFX_SP51_goal_f2f067af4667ed
+		cost = 5
+		prerequisite = {
+			focus = GER_strategic_petroleum_reserves
+		}
+		available = {
+			has_full_control_of_state = 42
+			has_full_control_of_state = 51
+		}
+		x = 16
+		y = 3
+		completion_reward = {
+			42 = {
+				add_resource = {
+					type = coal
+					amount = 16
+				}
+			}
+			51 = {
+				add_resource = {
+					type = coal
+					amount = 24
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_lower_the_requirements_for_armored_vehicles
+		icon = GFX_GER_lower_the_requirements_for_armored_vehicles
+		cost = 5
+		prerequisite = {
+			focus = GER_strategic_petroleum_reserves
+		}
+		prerequisite = {
+			focus = GER_expand_aluminum_deposits
+		}
+		x = 18
+		y = 3
+		completion_reward = {
+			add_ideas = lower_the_requirements_for_armored_vehicles
+		}
+	}
+	focus = {
+		id = GER_rhine_metals
+		icon = GFX_GER_rhine_metals
+		cost = 5
+		prerequisite = {
+			focus = GER_expand_aluminum_deposits
+		}
+		available = {
+			has_full_control_of_state = 42
+			has_full_control_of_state = 51
+		}
+		x = 20
+		y = 3
+		completion_reward = {
+			42 = {
+				add_resource = {
+					type = steel
+					amount = 28
+				}
+			}
+			51 = {
+				add_resource = {
+					type = steel
+					amount = 12
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_economic_fortress
+		icon = GFX_GER_use_the_wealth_of_the_junkers-32619
+		cost = 5
+		prerequisite = {
+			focus = GER_rhenish_coal_potential
+		}
+		prerequisite = {
+			focus = GER_lower_the_requirements_for_armored_vehicles
+		}
+		prerequisite = {
+			focus = GER_rhine_metals
+		}
+		x = 18
+		y = 4
+		completion_reward = {
+			remove_dynamic_modifier = { modifier = the_race_toward_autarky }
+			set_variable = { var_ger_local_resources_f = 0.0 }
+			set_variable = { var_ger_pr_lack_of_res_p_f = 0.0 }
+			set_variable = { var_ger_pr_speed_sunt_ref_f = 0.0 }
+			set_variable = { var_ger_min_export = 0.0 }
+			add_ideas = economic_fortress
+		}
+	}
+	focus = {
+		id = GER_attract_bohemian_concerns
+		icon = GFX_focus_PER_czech_tanks
+		cost = 5
+		prerequisite = {
+			focus = GER_the_race_toward_autarky
+		}
+		x = 23
+		y = 1
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				unlock_military_industrial_organization_tooltip = mio:CZE_skoda_works_german_organization
+				mio:CZE_skoda_works_german_organization = {
+					add_mio_size = 2
+					add_mio_funds_gain_factor = 0.25
+				}
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				unlock_military_industrial_organization_tooltip = mio:CZE_ceska_zbrojovka_uhersky_brod_organization
+				mio:CZE_ceska_zbrojovka_uhersky_brod_organization = {
+					add_mio_size = 2
+					add_mio_funds_gain_factor = 0.25
+				}
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				unlock_military_industrial_organization_tooltip = mio:CZE_bohmische_mahrische_maschinenfabrik_ag_german_organization
+				mio:CZE_bohmische_mahrische_maschinenfabrik_ag_german_organization = {
+					add_mio_size = 2
+					add_mio_funds_gain_factor = 0.25
+				}
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				unlock_military_industrial_organization_tooltip = mio:CZE_avia_german_organization
+				mio:CZE_avia_german_organization = {
+					add_mio_size = 2
+					add_mio_funds_gain_factor = 0.25
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_expansion_of_the_rheinmetall_industry
+		icon = GFX_GER_Krupp_Artillery
+		cost = 5
+		prerequisite = {
+			focus = GER_attract_bohemian_concerns
+		}
+		available = {
+			has_full_control_of_state = 51
+		}
+		x = 22
+		y = 2
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				mio:GER_rheinmetall_organization = {
+					add_mio_size = 2
+					add_mio_funds_gain_factor = 0.25
+					add_mio_research_bonus = 0.05
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_conversion_of_civilian_enterprises
+		icon = GFX_SP100_goal_1a56f17fcc01aa
+		cost = 5
+		prerequisite = {
+			focus = GER_attract_bohemian_concerns
+		}
+		available = {
+			num_of_civilian_factories > 3
+			any_owned_state = {
+				is_core_of = ROOT
+				is_fully_controlled_by = ROOT
+				industrial_complex > 0
+			}
+		}
+		x = 24
+		y = 2
+		completion_reward = {
+			random_core_state = {
+				limit = {
+					is_fully_controlled_by = ROOT
+					is_owned_by = ROOT
+					industrial_complex > 0
+				}
+				remove_building = {
+					type = industrial_complex
+					level = 1
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_fully_controlled_by = ROOT
+					is_owned_by = ROOT
+					industrial_complex > 0
+				}
+				remove_building = {
+					type = industrial_complex
+					level = 1
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_fully_controlled_by = ROOT
+					is_owned_by = ROOT
+					industrial_complex > 0
+				}
+				remove_building = {
+					type = industrial_complex
+					level = 1
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_fully_controlled_by = ROOT
+					is_owned_by = ROOT
+					industrial_complex > 0
+				}
+				remove_building = {
+					type = industrial_complex
+					level = 1
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_henschel_military_enterprises
+		icon = GFX_ger_heavy_tanks
+		cost = 5
+		prerequisite = {
+			focus = GER_expansion_of_the_rheinmetall_industry
+		}
+		x = 22
+		y = 3
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				mio:GER_henschel_organization = {
+					add_mio_size = 2
+					add_mio_funds_gain_factor = 0.25
+					add_mio_research_bonus = 0.05
+				}
+				mio:GER_henschel_kassel_organization = {
+					add_mio_size = 1
+					add_mio_funds_gain_factor = 0.25
+					add_mio_research_bonus = 0.05
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_subsidies_for_defense_contractors
+		icon = GFX_GER_Mauser_Walther_Opel
+		cost = 5
+		prerequisite = {
+			focus = GER_conversion_of_civilian_enterprises
+		}
+		available = {
+			any_owned_state = {
+				is_core_of = ROOT
+				is_fully_controlled_by = ROOT
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+		}
+		x = 24
+		y = 3
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				mio:GER_carl_walther_organization = {
+					add_mio_size = 1
+					add_mio_funds_gain_factor = 0.15
+					add_mio_research_bonus = 0.05
+				}
+				mio:GER_mauser_organization = {
+					add_mio_size = 1
+					add_mio_funds_gain_factor = 0.15
+					add_mio_research_bonus = 0.05
+				}
+				mio:GER_opel_organization = {
+					add_mio_size = 1
+					add_mio_funds_gain_factor = 0.15
+					add_mio_research_bonus = 0.05
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_owned_by = ROOT
+					is_fully_controlled_by = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = GER_arsenal_of_the_empire
+		icon = GFX_GER_Coordinated_Interception_Net
+		cost = 5
+		prerequisite = {
+			focus = GER_henschel_military_enterprises
+		}
+		prerequisite = {
+			focus = GER_subsidies_for_defense_contractors
+		}
+		available = {
+			any_owned_state = {
+				is_core_of = ROOT
+				is_fully_controlled_by = ROOT
+				free_building_slots = {
+					building = arms_factory
+					size > 1
+					include_locked = yes
+				}
+			}
+		}
+		x = 23
+		y = 4
+		completion_reward = {
+			add_ideas = arsenal_of_the_empire
+			random_core_state = {
+				limit = {
+					is_owned_by = ROOT
+					is_fully_controlled_by = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_owned_by = ROOT
+					is_fully_controlled_by = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_owned_by = ROOT
+					is_fully_controlled_by = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+}

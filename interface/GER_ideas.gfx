@@ -1,0 +1,14 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_army_armor_corps"
+		texturefile = "gfx/interface/ideas/army_armor_corps.png"
+	}
+	spriteType = {
+		name = "GFX_idea_generic_autarky"
+		texturefile = "gfx/interface/ideas/generic_autarky.png"
+	}
+	spriteType = {
+		name = "GFX_idea_arsenal_of_the_empire"
+		texturefile = "gfx/interface/ideas/arsenal_of_the_empire.png"
+	}
+}

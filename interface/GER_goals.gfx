@@ -1,0 +1,1374 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_GER_lower_the_requirements_for_armored_vehicles"
+		texturefile = "gfx/interface/goals/GER/GER_lower_the_requirements_for_armored_vehicles.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_rhine_metals"
+		texturefile = "gfx/interface/goals/GER/GER_rhine_metals.png"
+	}
+	SpriteType = {
+		name = "GFX_generic_autarky"
+		texturefile = "gfx/interface/goals/generic_autarky.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_expand_aluminum_deposits"
+		texturefile = "gfx/interface/goals/GER/GER_expand_aluminum_deposits.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Accord_Between_National_Recht"
+		texturefile = "gfx/interface/goals/GER/GER_Accord_Between_National_Recht.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Achtung_Panzer"
+		texturefile = "gfx/interface/goals/GER/GER_Achtung_Panzer.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Activate_Festung_Nordstern"
+		texturefile = "gfx/interface/goals/GER/GER_Activate_Festung_Nordstern.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Address_Ludendorffs_Image"
+		texturefile = "gfx/interface/goals/GER/GER_Address_Ludendorffs_Image.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Adel_Verpflichtet"
+		texturefile = "gfx/interface/goals/GER/GER_Adel_Verpflichtet.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Aerial_Warning_Systems"
+		texturefile = "gfx/interface/goals/GER/GER_Aerial_Warning_Systems.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Agriculture_Science_Production"
+		texturefile = "gfx/interface/goals/GER/GER_Agriculture_Science_Production.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_All_Consuming_Conglomerate"
+		texturefile = "gfx/interface/goals/GER/GER_All_Consuming_Conglomerate.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_All_Currents_Young_Conservatism"
+		texturefile = "gfx/interface/goals/GER/GER_All_Currents_Young_Conservatism.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_All_Kaisers_Subjects"
+		texturefile = "gfx/interface/goals/GER/GER_All_Kaisers_Subjects.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_All_Seven_Seas"
+		texturefile = "gfx/interface/goals/GER/GER_All_Seven_Seas.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Alte_Neue_Ostpolitik"
+		texturefile = "gfx/interface/goals/GER/GER_Alte_Neue_Ostpolitik.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Amassing_Aspirin"
+		texturefile = "gfx/interface/goals/GER/GER_Amassing_Aspirin.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Amazing_Atom"
+		texturefile = "gfx/interface/goals/GER/GER_Amazing_Atom.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Arados_Schnellbomber"
+		texturefile = "gfx/interface/goals/GER/GER_Arados_Schnellbomber.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Armeehelferinnen"
+		texturefile = "gfx/interface/goals/GER/GER_Armeehelferinnen.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Armored_Ace"
+		texturefile = "gfx/interface/goals/GER/GER_Armored_Ace.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Army_Clockwork"
+		texturefile = "gfx/interface/goals/GER/GER_Army_Clockwork.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Army_State"
+		texturefile = "gfx/interface/goals/GER/GER_Army_State.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Ascension_Lords_Zollern"
+		texturefile = "gfx/interface/goals/GER/GER_Ascension_Lords_Zollern.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Ascension_Steel_Eagle"
+		texturefile = "gfx/interface/goals/GER/GER_Ascension_Steel_Eagle.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Atomic_Nest"
+		texturefile = "gfx/interface/goals/GER/GER_Atomic_Nest.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Auftragstaktik"
+		texturefile = "gfx/interface/goals/GER/GER_Auftragstaktik.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Ausnahmezustand_Made_Manifest"
+		texturefile = "gfx/interface/goals/GER/GER_Ausnahmezustand_Made_Manifest.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Autocracy_Demand"
+		texturefile = "gfx/interface/goals/GER/GER_Autocracy_Demand.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Baton_Built_Consent"
+		texturefile = "gfx/interface/goals/GER/GER_Baton_Built_Consent.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Battalion_Beartrap"
+		texturefile = "gfx/interface/goals/GER/GER_Battalion_Beartrap.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Battle_Skies"
+		texturefile = "gfx/interface/goals/GER/GER_Battle_Skies.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Beckers_New_Ballistics"
+		texturefile = "gfx/interface/goals/GER/GER_Beckers_New_Ballistics.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Begin_Reichsautobahn_Project"
+		texturefile = "gfx/interface/goals/GER/GER_Begin_Reichsautobahn_Project.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Berlins_Own_Steelworks_Vestag"
+		texturefile = "gfx/interface/goals/GER/GER_Berlins_Own_Steelworks_Vestag.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Bildungstaat"
+		texturefile = "gfx/interface/goals/GER/GER_Bildungstaat.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Bismarckian_Paternalism"
+		texturefile = "gfx/interface/goals/GER/GER_Bismarckian_Paternalism.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Black_Monday_Strikes"
+		texturefile = "gfx/interface/goals/GER/GER_Black_Monday_Strikes.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Bolstering_Eastern_Garrisons"
+		texturefile = "gfx/interface/goals/GER/GER_Bolstering_Eastern_Garrisons.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Boot_Socialists"
+		texturefile = "gfx/interface/goals/GER/GER_Boot_Socialists.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Breakthrough_Flesh_Steel"
+		texturefile = "gfx/interface/goals/GER/GER_Breakthrough_Flesh_Steel.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Bredows_Blades_Dark"
+		texturefile = "gfx/interface/goals/GER/GER_Bredows_Blades_Dark.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Brighest_Minds"
+		texturefile = "gfx/interface/goals/GER/GER_Brighest_Minds.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Britannia_German_Forever"
+		texturefile = "gfx/interface/goals/GER/GER_Britannia_German_Forever.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Broaden_Kreuzzeitungs_Reach"
+		texturefile = "gfx/interface/goals/GER/GER_Broaden_Kreuzzeitungs_Reach.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Burning_Coasts"
+		texturefile = "gfx/interface/goals/GER/GER_Burning_Coasts.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Capsize_Channel_Threat"
+		texturefile = "gfx/interface/goals/GER/GER_Capsize_Channel_Threat.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Carry_Tirpitzs_Torch"
+		texturefile = "gfx/interface/goals/GER/GER_Carry_Tirpitzs_Torch.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Cartels_Court"
+		texturefile = "gfx/interface/goals/GER/GER_Cartels_Court.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Censor_Press"
+		texturefile = "gfx/interface/goals/GER/GER_Censor_Press.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Chanson_Lothaire"
+		texturefile = "gfx/interface/goals/GER/GER_Chanson_Lothaire.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Charging_Forth_VARTA"
+		texturefile = "gfx/interface/goals/GER/GER_Charging_Forth_VARTA.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Charting_Hertzs_Waves"
+		texturefile = "gfx/interface/goals/GER/GER_Charting_Hertzs_Waves.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Chemists_Go_Upstream"
+		texturefile = "gfx/interface/goals/GER/GER_Chemists_Go_Upstream.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Choosing_Concretes_Place"
+		texturefile = "gfx/interface/goals/GER/GER_Choosing_Concretes_Place.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Clamping_Reichsbanks_Generosity"
+		texturefile = "gfx/interface/goals/GER/GER_Clamping_Reichsbanks_Generosity.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Coburgs_Iron_Reign"
+		texturefile = "gfx/interface/goals/GER/GER_Coburgs_Iron_Reign.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Command_Without_Vice"
+		texturefile = "gfx/interface/goals/GER/GER_Command_Without_Vice.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Completing_European_Machine"
+		texturefile = "gfx/interface/goals/GER/GER_Completing_European_Machine.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Conservative_Revolution"
+		texturefile = "gfx/interface/goals/GER/GER_Conservative_Revolution.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Continued_Air_Competitions"
+		texturefile = "gfx/interface/goals/GER/GER_Continued_Air_Competitions.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Coordinated_Interception_Net"
+		texturefile = "gfx/interface/goals/GER/GER_Coordinated_Interception_Net.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Count_Rundstedts_Keep"
+		texturefile = "gfx/interface/goals/GER/GER_Count_Rundstedts_Keep.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Cross_Channel_Reconciliation"
+		texturefile = "gfx/interface/goals/GER/GER_Cross_Channel_Reconciliation.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Crown_World"
+		texturefile = "gfx/interface/goals/GER/GER_Crown_World.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Crucify_Degenerates"
+		texturefile = "gfx/interface/goals/GER/GER_Crucify_Degenerates.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Crucify_Remnants_Spartakus"
+		texturefile = "gfx/interface/goals/GER/GER_Crucify_Remnants_Spartakus.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Cult_Speed"
+		texturefile = "gfx/interface/goals/GER/GER_Cult_Speed.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Curtail_Federalist_Ambitions"
+		texturefile = "gfx/interface/goals/GER/GER_Curtail_Federalist_Ambitions.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_DVLP"
+		texturefile = "gfx/interface/goals/GER/GER_DVLP.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Das_Nebelwerfer"
+		texturefile = "gfx/interface/goals/GER/GER_Das_Nebelwerfer.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Das_Vaterland_Spricht"
+		texturefile = "gfx/interface/goals/GER/GER_Das_Vaterland_Spricht.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Dawn_Panzergrenadier"
+		texturefile = "gfx/interface/goals/GER/GER_Dawn_Panzergrenadier.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Death_From_Above"
+		texturefile = "gfx/interface/goals/GER/GER_Death_From_Above.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Decouple_Lands_Ile"
+		texturefile = "gfx/interface/goals/GER/GER_Decouple_Lands_Ile.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Democratic_Christian_Corporatism"
+		texturefile = "gfx/interface/goals/GER/GER_Democratic_Christian_Corporatism.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Der_Erloser_Ostens"
+		texturefile = "gfx/interface/goals/GER/GER_Der_Erloser_Ostens.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Der_Uranverein"
+		texturefile = "gfx/interface/goals/GER/GER_Der_Uranverein.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Desperate_Struggle"
+		texturefile = "gfx/interface/goals/GER/GER_Desperate_Struggle.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Deutsche_Luftflotte"
+		texturefile = "gfx/interface/goals/GER/GER_Deutsche_Luftflotte.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Deutsches_Heer"
+		texturefile = "gfx/interface/goals/GER/GER_Deutsches_Heer.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Die_Signature"
+		texturefile = "gfx/interface/goals/GER/GER_Die_Signature.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Diplomatic_Approach"
+		texturefile = "gfx/interface/goals/GER/GER_Diplomatic_Approach.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Directing_Tirpitz_Program"
+		texturefile = "gfx/interface/goals/GER/GER_Directing_Tirpitz_Program.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_DkP"
+		texturefile = "gfx/interface/goals/GER/GER_DkP.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Dogfighting_Precedence"
+		texturefile = "gfx/interface/goals/GER/GER_Dogfighting_Precedence.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Donitzs_Unterseeboote"
+		texturefile = "gfx/interface/goals/GER/GER_Donitzs_Unterseeboote.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Drinks_Our_Dutch_Cousins"
+		texturefile = "gfx/interface/goals/GER/GER_Drinks_Our_Dutch_Cousins.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Duesterbergs_Saalschutz"
+		texturefile = "gfx/interface/goals/GER/GER_Duesterbergs_Saalschutz.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Dusting_Off_Relics"
+		texturefile = "gfx/interface/goals/GER/GER_Dusting_Off_Relics.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Ease_Frances_Suffering"
+		texturefile = "gfx/interface/goals/GER/GER_Ease_Frances_Suffering.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Eastern_Hansa"
+		texturefile = "gfx/interface/goals/GER/GER_Eastern_Hansa.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Economic_Galvanism"
+		texturefile = "gfx/interface/goals/GER/GER_Economic_Galvanism.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Economy_Humane_Engineering"
+		texturefile = "gfx/interface/goals/GER/GER_Economy_Humane_Engineering.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Elastic_Defense"
+		texturefile = "gfx/interface/goals/GER/GER_Elastic_Defense.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Elite_Prussian_Schools"
+		texturefile = "gfx/interface/goals/GER/GER_Elite_Prussian_Schools.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Emphasize_Aerobatics"
+		texturefile = "gfx/interface/goals/GER/GER_Emphasize_Aerobatics.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Emphasize_Rapid_Infantry"
+		texturefile = "gfx/interface/goals/GER/GER_Emphasize_Rapid_Infantry.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Emphasize_Smaller_Vessels"
+		texturefile = "gfx/interface/goals/GER/GER_Emphasize_Smaller_Vessels.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Empower_the_Reichsbank"
+		texturefile = "gfx/interface/goals/GER/GER_Empower_the_Reichsbank.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Energy_Security_Petrochemicals"
+		texturefile = "gfx/interface/goals/GER/GER_Energy_Security_Petrochemicals.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Enlightening_Spirit_Capitalism"
+		texturefile = "gfx/interface/goals/GER/GER_Enlightening_Spirit_Capitalism.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Ensure_Supremacy_Hugenberg_Konzern"
+		texturefile = "gfx/interface/goals/GER/GER_Ensure_Supremacy_Hugenberg_Konzern.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Equalization_Heer"
+		texturefile = "gfx/interface/goals/GER/GER_Equalization_Heer.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Erneuerung_Kaiserlichen_Werft"
+		texturefile = "gfx/interface/goals/GER/GER_Erneuerung_Kaiserlichen_Werft.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Erzberger_Bruning_Tax_Reform"
+		texturefile = "gfx/interface/goals/GER/GER_Erzberger_Bruning_Tax_Reform.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Eternal_Weapon_Testing"
+		texturefile = "gfx/interface/goals/GER/GER_Eternal_Weapon_Testing.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Evacuation_Orders"
+		texturefile = "gfx/interface/goals/GER/GER_Evacuation_Orders.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Ever_Present_Aristocracy"
+		texturefile = "gfx/interface/goals/GER/GER_Ever_Present_Aristocracy.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Every_Man_Does_His_Part"
+		texturefile = "gfx/interface/goals/GER/GER_Every_Man_Does_His_Part.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Expand_Kaiser_Wilhelm_Society"
+		texturefile = "gfx/interface/goals/GER/GER_Expand_Kaiser_Wilhelm_Society.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Extend_Controls"
+		texturefile = "gfx/interface/goals/GER/GER_Extend_Controls.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Farers_Air"
+		texturefile = "gfx/interface/goals/GER/GER_Farers_Air.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Fatherland_Guides"
+		texturefile = "gfx/interface/goals/GER/GER_Fatherland_Guides.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Feudal_Industrial_Scheme"
+		texturefile = "gfx/interface/goals/GER/GER_Feudal_Industrial_Scheme.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Flock_Predation"
+		texturefile = "gfx/interface/goals/GER/GER_Flock_Predation.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Flugel_Freiheit"
+		texturefile = "gfx/interface/goals/GER/GER_Flugel_Freiheit.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Flying_Above_Wolfpacks"
+		texturefile = "gfx/interface/goals/GER/GER_Flying_Above_Wolfpacks.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Flying_Away_From_Paperwork"
+		texturefile = "gfx/interface/goals/GER/GER_Flying_Away_From_Paperwork.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Follow_Prussias_Example"
+		texturefile = "gfx/interface/goals/GER/GER_Follow_Prussias_Example.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_For_Germany"
+		texturefile = "gfx/interface/goals/GER/GER_For_Germany.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Force_Reichsbanks_Hand"
+		texturefile = "gfx/interface/goals/GER/GER_Force_Reichsbanks_Hand.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Force_Them_Into_Silence"
+		texturefile = "gfx/interface/goals/GER/GER_Force_Them_Into_Silence.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Free_Claim_Third_Reich"
+		texturefile = "gfx/interface/goals/GER/GER_Free_Claim_Third_Reich.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_From_Fighter_Instructor"
+		texturefile = "gfx/interface/goals/GER/GER_From_Fighter_Instructor.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Future_Economic_Power"
+		texturefile = "gfx/interface/goals/GER/GER_Future_Economic_Power.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_General_Okhrana"
+		texturefile = "gfx/interface/goals/GER/GER_General_Okhrana.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_German_Path_Peace_Europe"
+		texturefile = "gfx/interface/goals/GER/GER_German_Path_Peace_Europe.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_German_Pilots"
+		texturefile = "gfx/interface/goals/GER/GER_German_Pilots.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Give_Bombers_Some_Teeth"
+		texturefile = "gfx/interface/goals/GER/GER_Give_Bombers_Some_Teeth.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Glaube_Grossen_Generalstab"
+		texturefile = "gfx/interface/goals/GER/GER_Glaube_Grossen_Generalstab.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Global_Shipyard_Project"
+		texturefile = "gfx/interface/goals/GER/GER_Global_Shipyard_Project.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Globe_Guns_Gears"
+		texturefile = "gfx/interface/goals/GER/GER_Globe_Guns_Gears.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Gold_Mark"
+		texturefile = "gfx/interface/goals/GER/GER_Gold_Mark.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Gott_Mit_Uns"
+		texturefile = "gfx/interface/goals/GER/GER_Gott_Mit_Uns.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Gouverneur_Panzertruppe"
+		texturefile = "gfx/interface/goals/GER/GER_Gouverneur_Panzertruppe.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Grossdeutschland_Finalized"
+		texturefile = "gfx/interface/goals/GER/GER_Grossdeutschland_Finalized.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Guderians_Blitzkrieg"
+		texturefile = "gfx/interface/goals/GER/GER_Guderians_Blitzkrieg.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Halifax_Conference"
+		texturefile = "gfx/interface/goals/GER/GER_Halifax_Conference.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Harlinghausens_War_Over_Sea"
+		texturefile = "gfx/interface/goals/GER/GER_Harlinghausens_War_Over_Sea.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Heading_Electromechanical_Future"
+		texturefile = "gfx/interface/goals/GER/GER_Heading_Electromechanical_Future.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Heil_Tube_Duodiode_Experiments"
+		texturefile = "gfx/interface/goals/GER/GER_Heil_Tube_Duodiode_Experiments.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Heisserkieg"
+		texturefile = "gfx/interface/goals/GER/GER_Heisserkieg.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Hochindustrialisierung_Vorangetrieben"
+		texturefile = "gfx/interface/goals/GER/GER_Hochindustrialisierung_Vorangetrieben.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Hochseeflotte_Leadership"
+		texturefile = "gfx/interface/goals/GER/GER_Hochseeflotte_Leadership.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Hochseeflotte_Royal_Navy"
+		texturefile = "gfx/interface/goals/GER/GER_Hochseeflotte_Royal_Navy.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Hohenzollern_Class"
+		texturefile = "gfx/interface/goals/GER/GER_Hohenzollern_Class.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Holy_Fire_Kustrin"
+		texturefile = "gfx/interface/goals/GER/GER_Holy_Fire_Kustrin.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Homes_Modern_German_City"
+		texturefile = "gfx/interface/goals/GER/GER_Homes_Modern_German_City.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Horned_Vanguard"
+		texturefile = "gfx/interface/goals/GER/GER_Horned_Vanguard.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Hunting_Tanks_Birds"
+		texturefile = "gfx/interface/goals/GER/GER_Hunting_Tanks_Birds.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Hutiers_Stahlgewittern"
+		texturefile = "gfx/interface/goals/GER/GER_Hutiers_Stahlgewittern.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Immelmann_Boelcke_Legacy"
+		texturefile = "gfx/interface/goals/GER/GER_Immelmann_Boelcke_Legacy.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Immortal_Engine"
+		texturefile = "gfx/interface/goals/GER/GER_Immortal_Engine.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Imperial_Will_Power"
+		texturefile = "gfx/interface/goals/GER/GER_Imperial_Will_Power.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_In_Hall_Hidden_King"
+		texturefile = "gfx/interface/goals/GER/GER_In_Hall_Hidden_King.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Industrial_Architecture"
+		texturefile = "gfx/interface/goals/GER/GER_Industrial_Architecture.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Industry_Fund"
+		texturefile = "gfx/interface/goals/GER/GER_Industry_Fund.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Introduce_Euromark"
+		texturefile = "gfx/interface/goals/GER/GER_Introduce_Euromark.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Investigate_Cisrhenian_Infiltration"
+		texturefile = "gfx/interface/goals/GER/GER_Investigate_Cisrhenian_Infiltration.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Italy_Outreach"
+		texturefile = "gfx/interface/goals/GER/GER_Italy_Outreach.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Jeune_Industrie"
+		texturefile = "gfx/interface/goals/GER/GER_Jeune_Industrie.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Junkers_Money"
+		texturefile = "gfx/interface/goals/GER/GER_Junkers_Money.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Kaiserliche_Domane"
+		texturefile = "gfx/interface/goals/GER/GER_Kaiserliche_Domane.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Kaiserliche_Marine"
+		texturefile = "gfx/interface/goals/GER/GER_Kaiserliche_Marine.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Kaiserliche_Marine_Naval_Divisions"
+		texturefile = "gfx/interface/goals/GER/GER_Kaiserliche_Marine_Naval_Divisions.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Kaiserliche_Volksgemeinschaft"
+		texturefile = "gfx/interface/goals/GER/GER_Kaiserliche_Volksgemeinschaft.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Kamarillas_Shadow_Looms"
+		texturefile = "gfx/interface/goals/GER/GER_Kamarillas_Shadow_Looms.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Kampffront_Schwarz_Weiss_Rot"
+		texturefile = "gfx/interface/goals/GER/GER_Kampffront_Schwarz_Weiss_Rot.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Kesselrings_Sonderverbanden"
+		texturefile = "gfx/interface/goals/GER/GER_Kesselrings_Sonderverbanden.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Knight_Air"
+		texturefile = "gfx/interface/goals/GER/GER_Knight_Air.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Kriegsmarines_Spear"
+		texturefile = "gfx/interface/goals/GER/GER_Kriegsmarines_Spear.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Krupp_Artillery"
+		texturefile = "gfx/interface/goals/GER/GER_Krupp_Artillery.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Krupps_Workers_Colonies"
+		texturefile = "gfx/interface/goals/GER/GER_Krupps_Workers_Colonies.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Kruppsche_Nachtscheinanlage"
+		texturefile = "gfx/interface/goals/GER/GER_Kruppsche_Nachtscheinanlage.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_La_France_Enchainee"
+		texturefile = "gfx/interface/goals/GER/GER_La_France_Enchainee.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Landsturm"
+		texturefile = "gfx/interface/goals/GER/GER_Landsturm.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Lay_Groundwork_Reichskonkordat"
+		texturefile = "gfx/interface/goals/GER/GER_Lay_Groundwork_Reichskonkordat.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Legacy_Deutsche_Edison"
+		texturefile = "gfx/interface/goals/GER/GER_Legacy_Deutsche_Edison.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Legend_Aerial_Dueling"
+		texturefile = "gfx/interface/goals/GER/GER_Legend_Aerial_Dueling.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Let_Birds_Go_Free"
+		texturefile = "gfx/interface/goals/GER/GER_Let_Birds_Go_Free.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Like_Legions_Rome"
+		texturefile = "gfx/interface/goals/GER/GER_Like_Legions_Rome.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Los_Los_Los"
+		texturefile = "gfx/interface/goals/GER/GER_Los_Los_Los.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Lurking_Wolf_Packs"
+		texturefile = "gfx/interface/goals/GER/GER_Lurking_Wolf_Packs.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Luxury_Made_Affordable"
+		texturefile = "gfx/interface/goals/GER/GER_Luxury_Made_Affordable.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Machine_Empire"
+		texturefile = "gfx/interface/goals/GER/GER_Machine_Empire.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Machine_Marches_On"
+		texturefile = "gfx/interface/goals/GER/GER_Machine_Marches_On.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Maintaining_Their_Privileges"
+		texturefile = "gfx/interface/goals/GER/GER_Maintaining_Their_Privileges.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Mars_Cult"
+		texturefile = "gfx/interface/goals/GER/GER_Mars_Cult.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Master_of_the_World"
+		texturefile = "gfx/interface/goals/GER/GER_Master_of_the_World.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Mauser_Walther_Opel"
+		texturefile = "gfx/interface/goals/GER/GER_Mauser_Walther_Opel.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Mauser_Werke_Contracts"
+		texturefile = "gfx/interface/goals/GER/GER_Mauser_Werke_Contracts.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Mechanical_Goliath"
+		texturefile = "gfx/interface/goals/GER/GER_Mechanical_Goliath.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Meister_Krieges"
+		texturefile = "gfx/interface/goals/GER/GER_Meister_Krieges.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Militarisiert_Mondscheinsonate"
+		texturefile = "gfx/interface/goals/GER/GER_Militarisiert_Mondscheinsonate.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Military_Starvation_Diet"
+		texturefile = "gfx/interface/goals/GER/GER_Military_Starvation_Diet.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Mind_Matches_Wheels"
+		texturefile = "gfx/interface/goals/GER/GER_Mind_Matches_Wheels.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Mitteleuropa_German"
+		texturefile = "gfx/interface/goals/GER/GER_Mitteleuropa_German.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Mitteleuropan_Army"
+		texturefile = "gfx/interface/goals/GER/GER_Mitteleuropan_Army.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Model_Order_Efficiency"
+		texturefile = "gfx/interface/goals/GER/GER_Model_Order_Efficiency.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Models_War_Will"
+		texturefile = "gfx/interface/goals/GER/GER_Models_War_Will.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Modern_Jager"
+		texturefile = "gfx/interface/goals/GER/GER_Modern_Jager.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Modern_Ostsiedlung"
+		texturefile = "gfx/interface/goals/GER/GER_Modern_Ostsiedlung.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Modern_Soldiers_Modern_Rifles"
+		texturefile = "gfx/interface/goals/GER/GER_Modern_Soldiers_Modern_Rifles.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Modernizing_Ludendorff_Line"
+		texturefile = "gfx/interface/goals/GER/GER_Modernizing_Ludendorff_Line.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Monarch_Among_His_People"
+		texturefile = "gfx/interface/goals/GER/GER_Monarch_Among_His_People.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Moonlit_Gunnery"
+		texturefile = "gfx/interface/goals/GER/GER_Moonlit_Gunnery.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Most_Loyal_Government"
+		texturefile = "gfx/interface/goals/GER/GER_Most_Loyal_Government.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Nationalist_Nascence_War_Culture"
+		texturefile = "gfx/interface/goals/GER/GER_Nationalist_Nascence_War_Culture.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Neu_Weltpolitik"
+		texturefile = "gfx/interface/goals/GER/GER_Neu_Weltpolitik.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_New_Life_Schutzkorps"
+		texturefile = "gfx/interface/goals/GER/GER_New_Life_Schutzkorps.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Nicolais_Perfected_Abwehr"
+		texturefile = "gfx/interface/goals/GER/GER_Nicolais_Perfected_Abwehr.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_No_More_Bruderkriegs"
+		texturefile = "gfx/interface/goals/GER/GER_No_More_Bruderkriegs.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Noblest_Universities"
+		texturefile = "gfx/interface/goals/GER/GER_Noblest_Universities.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Not_One_Speck_Waste"
+		texturefile = "gfx/interface/goals/GER/GER_Not_One_Speck_Waste.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Notenbanken_Question"
+		texturefile = "gfx/interface/goals/GER/GER_Notenbanken_Question.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Observe_Simmering_East"
+		texturefile = "gfx/interface/goals/GER/GER_Observe_Simmering_East.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Oceanic_War_Maneuver"
+		texturefile = "gfx/interface/goals/GER/GER_Oceanic_War_Maneuver.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Old_Throne_Refurbished"
+		texturefile = "gfx/interface/goals/GER/GER_Old_Throne_Refurbished.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Operational_Arts"
+		texturefile = "gfx/interface/goals/GER/GER_Operational_Arts.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Optimal_Testing_Ground"
+		texturefile = "gfx/interface/goals/GER/GER_Optimal_Testing_Ground.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Order_Land_Orders"
+		texturefile = "gfx/interface/goals/GER/GER_Order_Land_Orders.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Ostwacht_Hielt_Osten"
+		texturefile = "gfx/interface/goals/GER/GER_Ostwacht_Hielt_Osten.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Ostwall"
+		texturefile = "gfx/interface/goals/GER/GER_Ostwall.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Out_Many_Bahnen_One_Reichsbahn"
+		texturefile = "gfx/interface/goals/GER/GER_Out_Many_Bahnen_One_Reichsbahn.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Overcome_Storm"
+		texturefile = "gfx/interface/goals/GER/GER_Overcome_Storm.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Panzerschokolade"
+		texturefile = "gfx/interface/goals/GER/GER_Panzerschokolade.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Patrimony_Old_West"
+		texturefile = "gfx/interface/goals/GER/GER_Patrimony_Old_West.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Paulus_Bureaucratic_Engine"
+		texturefile = "gfx/interface/goals/GER/GER_Paulus_Bureaucratic_Engine.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Perfecting_War_Maneuver"
+		texturefile = "gfx/interface/goals/GER/GER_Perfecting_War_Maneuver.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Perpetual_Harassment"
+		texturefile = "gfx/interface/goals/GER/GER_Perpetual_Harassment.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Physics_Mania"
+		texturefile = "gfx/interface/goals/GER/GER_Physics_Mania.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Pioneers_European_Edisons"
+		texturefile = "gfx/interface/goals/GER/GER_Pioneers_European_Edisons.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Polish_Party"
+		texturefile = "gfx/interface/goals/GER/GER_Polish_Party.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Power_Electrification"
+		texturefile = "gfx/interface/goals/GER/GER_Power_Electrification.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Power_Future"
+		texturefile = "gfx/interface/goals/GER/GER_Power_Future.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Practicality_Focus"
+		texturefile = "gfx/interface/goals/GER/GER_Practicality_Focus.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Prinzenflottille"
+		texturefile = "gfx/interface/goals/GER/GER_Prinzenflottille.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Profiteers_Opportunists_Beware"
+		texturefile = "gfx/interface/goals/GER/GER_Profiteers_Opportunists_Beware.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Projekt_Rottenflieger"
+		texturefile = "gfx/interface/goals/GER/GER_Projekt_Rottenflieger.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Promise_Kampfgruppe"
+		texturefile = "gfx/interface/goals/GER/GER_Promise_Kampfgruppe.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Push_BNL_Towards_Freikorps_Hannover"
+		texturefile = "gfx/interface/goals/GER/GER_Push_BNL_Towards_Freikorps_Hannover.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Raeders_Floating_Fortresses"
+		texturefile = "gfx/interface/goals/GER/GER_Raeders_Floating_Fortresses.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Rationalizing_Production_Lines"
+		texturefile = "gfx/interface/goals/GER/GER_Rationalizing_Production_Lines.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Reactivate_Supreme_War_Command"
+		texturefile = "gfx/interface/goals/GER/GER_Reactivate_Supreme_War_Command.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Real_Wealths_Natural_Dynamics"
+		texturefile = "gfx/interface/goals/GER/GER_Real_Wealths_Natural_Dynamics.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Reassess_Protectionism"
+		texturefile = "gfx/interface/goals/GER/GER_Reassess_Protectionism.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Red_Baron_Flies_Again"
+		texturefile = "gfx/interface/goals/GER/GER_Red_Baron_Flies_Again.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Reichskanzler_Hugenberg"
+		texturefile = "gfx/interface/goals/GER/GER_Reichskanzler_Hugenberg.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Reichstag"
+		texturefile = "gfx/interface/goals/GER/GER_Reichstag.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Reichstag_Reconfigured"
+		texturefile = "gfx/interface/goals/GER/GER_Reichstag_Reconfigured.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Reichstag_Volksdeputierten"
+		texturefile = "gfx/interface/goals/GER/GER_Reichstag_Volksdeputierten.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Reigniting_Chemists_War"
+		texturefile = "gfx/interface/goals/GER/GER_Reigniting_Chemists_War.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Rely_Escorts"
+		texturefile = "gfx/interface/goals/GER/GER_Rely_Escorts.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Remedy_Lions_Maladies"
+		texturefile = "gfx/interface/goals/GER/GER_Remedy_Lions_Maladies.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Renault_Mercedes_Projects"
+		texturefile = "gfx/interface/goals/GER/GER_Renault_Mercedes_Projects.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Rhenish_Vanguard_Federalism"
+		texturefile = "gfx/interface/goals/GER/GER_Rhenish_Vanguard_Federalism.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Roll_Up_Our_Sleeves"
+		texturefile = "gfx/interface/goals/GER/GER_Roll_Up_Our_Sleeves.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Rotte_Schwarm"
+		texturefile = "gfx/interface/goals/GER/GER_Rotte_Schwarm.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Saboteurs_Spies_Specialists"
+		texturefile = "gfx/interface/goals/GER/GER_Saboteurs_Spies_Specialists.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Safe_Pair_Hands"
+		texturefile = "gfx/interface/goals/GER/GER_Safe_Pair_Hands.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Sail_With_Speed"
+		texturefile = "gfx/interface/goals/GER/GER_Sail_With_Speed.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Save_Blue_Blood"
+		texturefile = "gfx/interface/goals/GER/GER_Save_Blue_Blood.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Schleicher_Holds_Strings"
+		texturefile = "gfx/interface/goals/GER/GER_Schleicher_Holds_Strings.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Schnellschlachtschiff"
+		texturefile = "gfx/interface/goals/GER/GER_Schnellschlachtschiff.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Science_Brings_Fields_Life"
+		texturefile = "gfx/interface/goals/GER/GER_Science_Brings_Fields_Life.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Science_Saving_Lives"
+		texturefile = "gfx/interface/goals/GER/GER_Science_Saving_Lives.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Seal_Product_Quality"
+		texturefile = "gfx/interface/goals/GER/GER_Seal_Product_Quality.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Secure_Crown_Princes_Support"
+		texturefile = "gfx/interface/goals/GER/GER_Secure_Crown_Princes_Support.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_See_Every_Move_Ahead"
+		texturefile = "gfx/interface/goals/GER/GER_See_Every_Move_Ahead.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Send_Federalists_Packing"
+		texturefile = "gfx/interface/goals/GER/GER_Send_Federalists_Packing.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Sensing_Plastic_Future"
+		texturefile = "gfx/interface/goals/GER/GER_Sensing_Plastic_Future.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Sicilian_Whispers"
+		texturefile = "gfx/interface/goals/GER/GER_Sicilian_Whispers.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Siemens"
+		texturefile = "gfx/interface/goals/GER/GER_Siemens.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Sign_Elysee_Treaty"
+		texturefile = "gfx/interface/goals/GER/GER_Sign_Elysee_Treaty.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Sign_New_Zollverein_Treaties"
+		texturefile = "gfx/interface/goals/GER/GER_Sign_New_Zollverein_Treaties.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Silent_Hunter"
+		texturefile = "gfx/interface/goals/GER/GER_Silent_Hunter.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Sinking_Steel_Behemoths"
+		texturefile = "gfx/interface/goals/GER/GER_Sinking_Steel_Behemoths.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Smoke_Plumes_Krupp_Weapons_Forge"
+		texturefile = "gfx/interface/goals/GER/GER_Smoke_Plumes_Krupp_Weapons_Forge.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Social_Market_Model"
+		texturefile = "gfx/interface/goals/GER/GER_Social_Market_Model.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Sozialhilfe_Verstehen"
+		texturefile = "gfx/interface/goals/GER/GER_Sozialhilfe_Verstehen.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Spreading_Ottos_Ingenuity"
+		texturefile = "gfx/interface/goals/GER/GER_Spreading_Ottos_Ingenuity.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Springtime_Germany"
+		texturefile = "gfx/interface/goals/GER/GER_Springtime_Germany.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Stable_Germany"
+		texturefile = "gfx/interface/goals/GER/GER_Stable_Germany.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Stachelschwein_Schema"
+		texturefile = "gfx/interface/goals/GER/GER_Stachelschwein_Schema.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Storkampfstaffeln"
+		texturefile = "gfx/interface/goals/GER/GER_Storkampfstaffeln.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Strafing_Albion"
+		texturefile = "gfx/interface/goals/GER/GER_Strafing_Albion.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Strassers_Seevogel"
+		texturefile = "gfx/interface/goals/GER/GER_Strassers_Seevogel.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Streamlined_Hierarchy"
+		texturefile = "gfx/interface/goals/GER/GER_Streamlined_Hierarchy.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Sturmtruppen"
+		texturefile = "gfx/interface/goals/GER/GER_Sturmtruppen.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Subdue_Milieu"
+		texturefile = "gfx/interface/goals/GER/GER_Subdue_Milieu.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Subdue_Misguided_Barons"
+		texturefile = "gfx/interface/goals/GER/GER_Subdue_Misguided_Barons.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Subjugate_East"
+		texturefile = "gfx/interface/goals/GER/GER_Subjugate_East.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Successful_Stabilization"
+		texturefile = "gfx/interface/goals/GER/GER_Successful_Stabilization.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Supertrager"
+		texturefile = "gfx/interface/goals/GER/GER_Supertrager.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Support_Small_Business"
+		texturefile = "gfx/interface/goals/GER/GER_Support_Small_Business.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Supremacy_Shells_Innovation"
+		texturefile = "gfx/interface/goals/GER/GER_Supremacy_Shells_Innovation.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Sword_Recast_Spirit"
+		texturefile = "gfx/interface/goals/GER/GER_Sword_Recast_Spirit.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Tale_Two_Eagles"
+		texturefile = "gfx/interface/goals/GER/GER_Tale_Two_Eagles.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Tank_Busting_Art"
+		texturefile = "gfx/interface/goals/GER/GER_Tank_Busting_Art.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Targeted_Investment"
+		texturefile = "gfx/interface/goals/GER/GER_Targeted_Investment.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Telefunken_Calling"
+		texturefile = "gfx/interface/goals/GER/GER_Telefunken_Calling.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Tending_Germanys_Finest_IG_Farben"
+		texturefile = "gfx/interface/goals/GER/GER_Tending_Germanys_Finest_IG_Farben.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Territorial_Flying"
+		texturefile = "gfx/interface/goals/GER/GER_Territorial_Flying.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Terror_From_Deep"
+		texturefile = "gfx/interface/goals/GER/GER_Terror_From_Deep.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Terrorizing_Landsknecht"
+		texturefile = "gfx/interface/goals/GER/GER_Terrorizing_Landsknecht.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Testing_Corporatism"
+		texturefile = "gfx/interface/goals/GER/GER_Testing_Corporatism.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Tighten_Geopolitical_Grip"
+		texturefile = "gfx/interface/goals/GER/GER_Tighten_Geopolitical_Grip.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Tighten_Up_Our_Belts"
+		texturefile = "gfx/interface/goals/GER/GER_Tighten_Up_Our_Belts.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Total_Vertical_Integration"
+		texturefile = "gfx/interface/goals/GER/GER_Total_Vertical_Integration.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Towers_Concrete_Glass"
+		texturefile = "gfx/interface/goals/GER/GER_Towers_Concrete_Glass.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Two_Centuries_Militarism"
+		texturefile = "gfx/interface/goals/GER/GER_Two_Centuries_Militarism.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Udets_Stunts_Stukas"
+		texturefile = "gfx/interface/goals/GER/GER_Udets_Stunts_Stukas.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_United_Grid_United_Europe"
+		texturefile = "gfx/interface/goals/GER/GER_United_Grid_United_Europe.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Unity_Economic_Plenty"
+		texturefile = "gfx/interface/goals/GER/GER_Unity_Economic_Plenty.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Unity_Justice_Freedom"
+		texturefile = "gfx/interface/goals/GER/GER_Unity_Justice_Freedom.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Unrestrained_Innovation"
+		texturefile = "gfx/interface/goals/GER/GER_Unrestrained_Innovation.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Unshakeable_Prussian"
+		texturefile = "gfx/interface/goals/GER/GER_Unshakeable_Prussian.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Uphold_Mahan_Borckenhagen_Tirpitz_Line"
+		texturefile = "gfx/interface/goals/GER/GER_Uphold_Mahan_Borckenhagen_Tirpitz_Line.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Uplift_Mittelstand"
+		texturefile = "gfx/interface/goals/GER/GER_Uplift_Mittelstand.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Vernichtungsschlacht"
+		texturefile = "gfx/interface/goals/GER/GER_Vernichtungsschlacht.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Volckheims_Mechanization"
+		texturefile = "gfx/interface/goals/GER/GER_Volckheims_Mechanization.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_War_Not_Yet_Over"
+		texturefile = "gfx/interface/goals/GER/GER_War_Not_Yet_Over.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_War_Won_Men"
+		texturefile = "gfx/interface/goals/GER/GER_War_Won_Men.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Wehrtechnische_Fakultat_Morgen"
+		texturefile = "gfx/interface/goals/GER/GER_Wehrtechnische_Fakultat_Morgen.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Weltkaiser_Weltmeister"
+		texturefile = "gfx/interface/goals/GER/GER_Weltkaiser_Weltmeister.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Weltreich_Weltflieger"
+		texturefile = "gfx/interface/goals/GER/GER_Weltreich_Weltflieger.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Wiederganger_Terror"
+		texturefile = "gfx/interface/goals/GER/GER_Wiederganger_Terror.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Wingspan_Cross_Europe"
+		texturefile = "gfx/interface/goals/GER/GER_Wingspan_Cross_Europe.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Wirtschaftliche_Aufbau"
+		texturefile = "gfx/interface/goals/GER/GER_Wirtschaftliche_Aufbau.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_Zuse_Computer"
+		texturefile = "gfx/interface/goals/GER/GER_Zuse_Computer.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_crush_western_syndies"
+		texturefile = "gfx/interface/goals/GER/GER_crush_western_syndies.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_mitteleuropa"
+		texturefile = "gfx/interface/goals/GER/GER_mitteleuropa.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_renewed_militarism"
+		texturefile = "gfx/interface/goals/GER/GER_renewed_militarism.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_rights_for_service"
+		texturefile = "gfx/interface/goals/GER/GER_rights_for_service.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_deutschland_ber_alles-32745"
+		texturefile = "gfx/interface/goals/GER/GFX_GER_deutschland_ber_alles-32745.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_empower_the_verdeckte_reichspolizei-32617"
+		texturefile = "gfx/interface/goals/GER/GFX_GER_empower_the_verdeckte_reichspolizei-32617.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_establish_a_stronger_government-32518"
+		texturefile = "gfx/interface/goals/GER/GFX_GER_establish_a_stronger_government-32518.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_influence_the_reichstag-32516"
+		texturefile = "gfx/interface/goals/GER/GFX_GER_influence_the_reichstag-32516.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_radical_antisyndicalist_propaganda-32537"
+		texturefile = "gfx/interface/goals/GER/GFX_GER_radical_antisyndicalist_propaganda-32537.png"
+	}
+	SpriteType = {
+		name = "GFX_GER_use_the_wealth_of_the_junkers-32619"
+		texturefile = "gfx/interface/goals/GER/GFX_GER_use_the_wealth_of_the_junkers-32619.png"
+	}
+	SpriteType = {
+		name = "GFX_ger_heavy_tanks"
+		texturefile = "gfx/interface/goals/GER/ger_heavy_tanks.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GER_Heil_Im_Dir_Siegerkranza"
+		texturefile = "gfx/interface/goals/GER/goal_GER_Heil_Im_Dir_Siegerkranza.png"
+	}
+}

@@ -1,0 +1,45 @@
+# For the Duel Leader Title, Leader Names, and custom portrait!
+defined_text = {
+	name = GetDualLeaderName
+	text = {
+		trigger = {
+			tag = GER
+			has_country_flag = Wilhelm
+			has_country_flag = dual_leader_open
+		}
+		localization_key = GER_Wilhelm
+	}
+	text = {
+	localization_key = IAMERROR
+	}
+}
+
+defined_text = {
+	name = GetSecondTitle
+	text = {
+		trigger = {
+			tag = GER
+			has_country_flag = Wilhelm
+			has_country_flag = dual_leader_open
+		}
+		localization_key = GER_Wilhelm_title
+	}
+	text = {
+	localization_key = IAMERROR
+	}
+}
+
+defined_text = {
+    name = GetDualLeaderPortrait
+	text = {
+		trigger = {
+			tag = GER
+			has_country_flag = Wilhelm
+			has_country_flag = dual_leader_open
+		}
+		localization_key = "GFX_GER_Wilhelm_II"
+	}
+	text = {
+	localization_key = IAMERROR
+	}
+}
